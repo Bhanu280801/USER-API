@@ -1,0 +1,16 @@
+# Binaries
+user-api
+user-api.exe
+
+# Environment variables
+.env
+
+# Go workspace
+*.test
+*.out
+vendor/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
